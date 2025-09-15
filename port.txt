@@ -1,0 +1,5 @@
+port : 
+	9758 => List device 
+	6539 => Enc and wipe 
+	9579 => Dec and recover
+	8743 => Get Wipe Method
